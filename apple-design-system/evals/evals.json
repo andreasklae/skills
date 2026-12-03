@@ -1,0 +1,54 @@
+{
+  "skill_name": "apple-design-system",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "I'm building a sleep-tracking app for iPhone. I need a Settings screen with account info, notification preferences, and a privacy control for health data. Design it the Apple way: tell me the exact structure, components, type styles, colors, and states. Keep it short enough that I can implement it today.",
+      "expected_output": "A concrete iOS settings screen plan: grouped list with section headers, account row, notification toggles, privacy/health-data control, system text styles and semantic colors, Dynamic Type and dark mode, permission-in-context, and the states to cover.",
+      "files": [],
+      "expectations": [
+        "The plan uses a grouped or sectioned settings list (for example SwiftUI Form/List with Sections, or a grouped UITableView) rather than a custom card grid.",
+        "The plan specifies system text styles (for example Body, Headline, Footnote) and semantic/system colors rather than fixed hex values for labels and backgrounds.",
+        "The plan covers Dynamic Type and both light and dark appearances, including what happens at the largest text size.",
+        "The plan requests notification permission in context and treats the health-data privacy control as a privacy/permission concern, not a launch-time prompt.",
+        "The plan covers the relevant states: account loading/error or signed out, notifications off, health access denied, and destructive sign-out/delete confirmation.",
+        "The plan does not include an app-specific Dark Mode toggle; it relies on the system appearance.",
+        "The plan names concrete iOS components (for example NavigationStack, Form/List, Section, Toggle, LabeledContent, Button(role: .destructive)) and explains the screen hierarchy."
+      ]
+    },
+    {
+      "id": 1,
+      "prompt": "Review this macOS note-taking app screen: it has a custom pure-black title bar with the app logo on the left, a green circular 'New Note' button floating in the bottom-right, 9 pt light-gray body text on a white background, and a sidebar with four levels of folders. The app also has a 'Dark Mode' toggle in its preferences. What's wrong and how do I fix it?",
+      "expected_output": "A macOS design review that identifies the custom title bar, repeated logo, non-native floating action button, undersized/low-contrast body text, four-level sidebar, and app-specific dark mode toggle; cites Apple's guidance; gives concrete fixes and severities.",
+      "files": [],
+      "expectations": [
+        "Identifies the custom pure-black title bar and recommends native window chrome, standard traffic lights, and a real toolbar.",
+        "Identifies the repeated app logo in the title bar and recommends removing it or reducing its prominence.",
+        "Identifies the floating green circular New Note button as non-native on macOS and recommends a toolbar button, menu command, or standard control.",
+        "Identifies the 9 pt light-gray body text as below the macOS minimum text size and/or insufficient contrast, and recommends 13 pt body text with semantic label colors.",
+        "Identifies the four-level sidebar as too deep and recommends no more than two levels plus a content list or split view.",
+        "Identifies the app-specific Dark Mode toggle as wrong and recommends removing it in favor of the system appearance.",
+        "Gives each finding a severity and a concrete fix, and cites Apple guidance or the skill's pages rather than inventing rules.",
+        "States what cannot be verified from the description (for example exact contrast without hex values, actual spacing) rather than asserting it."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I'm building a Flutter app for iPhone and iPad. I need a bottom tab bar with Home, Search, Library, and Profile; a share action in the toolbar; a settings icon; and a delete action in a list row. Give me the exact SF Symbols names, variants, and the platform conventions I should follow on iOS and iPadOS. I don't want to guess symbol names.",
+      "expected_output": "Valid SF Symbols names and variants for each action, with fill variants in the tab bar and outline in toolbars/lists; iOS and iPadOS conventions including tab bar behavior, sidebar adaptation, 44pt targets, Dynamic Type, and cross-platform translation notes.",
+      "files": [],
+      "expectations": [
+        "Uses house or house.fill for Home, with a fill variant in the tab bar.",
+        "Uses magnifyingglass for Search.",
+        "Uses a valid Library symbol (for example books.vertical.fill, music.note.list, or rectangle.stack.fill) and verifies it.",
+        "Uses person.crop.circle.fill or person.fill for Profile in the tab bar.",
+        "Uses square.and.arrow.up for Share in the toolbar, in the outline variant.",
+        "Uses gear or gearshape for Settings, in the outline variant.",
+        "Uses trash for Delete in a list row, with destructive styling and the outline variant.",
+        "Distinguishes fill variants for tab bars from outline variants for toolbars and lists.",
+        "Mentions the iOS/iPadOS conventions: 44 pt targets, Dynamic Type, tab bar behavior, and iPad sidebar or split-view adaptation.",
+        "Notes that Flutter does not ship SF Symbols directly and gives a practical translation (CupertinoIcons, a symbol package, or native code)."
+      ]
+    }
+  ]
+}
