@@ -29,3 +29,7 @@
 - Source: Claudex's design language and its stage-E work (brain/wiki/concepts/design-language.md, postmortem 2026-11-09-interface-faults-found-one-at-a-time.md in the Claudex repo)
 - Summary: New `craft/system-rules.md`: rules for keeping a whole app consistent (focus/tension/release, superseded animations, exact concentric radii, one interval, the container gives geometry, rounder radii, rows that make room by measurement, an icon for every action, a picture before a sentence, every value exists, colour from data, the five layers of enforcement, test crowded and narrow). Each marked [HIG] or [judgement]. Linked from SKILL.md, index.md and the design-review checklist.
 - Touched: `craft/system-rules.md`, `SKILL.md`, `index.md`, `checklists/design-review.md`
+
+## 2026-12-04 — Circular corner clearance
+
+Added the 45° clearance calculation for rectangular content to craft/system-rules.md, with its domain, optical adjustment guidance, and a distinction between geometry and Apple guidance.

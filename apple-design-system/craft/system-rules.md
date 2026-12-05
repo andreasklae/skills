@@ -33,6 +33,7 @@ in one app, not Apple's word. Numbers marked *(Claudex)* are that app's choices,
 
 ## 2. Geometry you can measure
 
+- **Content near a circular corner.** For equal horizontal and vertical insets inside a circular corner of radius R, a rectangular item clears the arc by d when its nearest corner sits at d + (R − d)(1 − cos(π/4)) from both edges (0 ≤ d ≤ R). This is geometry, not an Apple-mandated padding value. Apply it to the visible bounds of icons or text, preserve the hit area, and check optical balance at each supported size. For nested surfaces, match the curve family as well as radius and measure the inset from the actual outer edge. [CSS corner shaping](https://www.w3.org/TR/css-borders-4/#corner-shaping)
 - **Concentric means exact.** A child in its parent's corner, the same distance `d` from both edges, has radius
   `R − d`. Below a smallest nested radius (≈4px) it is no longer nested: give it its own radius instead of a
   curve that cannot be parallel. *[HIG, layout; Apple's concentric shapes]*
