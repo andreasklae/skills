@@ -22,12 +22,8 @@ an accessibility problem, or finding the right SF Symbol.
 
 ## Install
 
-Betty discovers skills in `~/.claudex/skills/`. This folder is already there. For Claude Code,
-symlink or copy it to `~/.claude/skills/apple-design-system`:
-
-```bash
-ln -s ~/.claudex/skills/apple-design-system ~/.claude/skills/apple-design-system
-```
+See the [repository's README](../../README.md#install). By hand, link or copy this folder to
+`~/.claude/skills/apple-design-system`.
 
 ## SF Symbols
 

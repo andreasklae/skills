@@ -1,0 +1,54 @@
+{
+  "name": "andreasklae-skills",
+  "owner": {
+    "name": "andreasklae"
+  },
+  "metadata": {
+    "description": "Agent skills for working well: how to fix, tidy up, write postmortems, design for Apple platforms and use Obsidian",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apple-design-system",
+      "description": "Apple's Human Interface Guidelines as a wiki for designing, building and reviewing interfaces on Apple platforms",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/apple-design-system"]
+    },
+    {
+      "name": "at-ease",
+      "description": "Switch from working to conversation: clear, reflective replies, looking rather than doing",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/at-ease"]
+    },
+    {
+      "name": "cleanup",
+      "description": "The work is done; leave it tidy: docs, checks, commit and push, tickets, scratch, and a short report",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/cleanup"]
+    },
+    {
+      "name": "obsidian-cli",
+      "description": "Manage Obsidian vaults and develop plugins and themes with the Obsidian CLI",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/obsidian-cli"]
+    },
+    {
+      "name": "postmortem",
+      "description": "Write down what went wrong, why this fix, and what would have caught it sooner",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/postmortem"]
+    },
+    {
+      "name": "surgical",
+      "description": "Fix existing code like a surgeon: root cause, fixed in place, nothing stale left behind",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/surgical"]
+    }
+  ]
+}
