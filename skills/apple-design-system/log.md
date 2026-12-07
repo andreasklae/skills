@@ -33,3 +33,8 @@
 ## 2026-12-04 — Circular corner clearance
 
 Added the 45° clearance calculation for rectangular content to craft/system-rules.md, with its domain, optical adjustment guidance, and a distinction between geometry and Apple guidance.
+
+## 2026-12-07 | update | Links to Apple instead of a mirror
+
+- Summary: Removed the verbatim mirror of 123 HIG pages (`raw/apple-hig/`, `raw/index.md`) and its refresh script (`scripts/pull_hig.py`, `scripts/hig-slugs.txt`), so the skill restates none of Apple's text and stands alone in a public repository. Every citation of a mirrored page now links Apple's URL (61 distinct pages, each checked to answer at `<url>.md`); `source_file` in frontmatter is gone, `source` is Apple's URL. `raw/sources.md` moved to `sources.md`. Older entries above still name `raw/` paths: they say what was true then.
+- Touched: `SKILL.md`, `index.md`, `README.md`, `sources.md`, every curated page that cited the mirror

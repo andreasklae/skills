@@ -2,7 +2,6 @@
 name: Design review
 type: checklist
 source: https://developer.apple.com/design/human-interface-guidelines/design-principles
-source_file: raw/apple-hig/design-principles.md
 updated: 2026-11-02
 ---
 
@@ -147,7 +146,7 @@ Improvements.
 
 - [Apple HIG — Design principles](https://developer.apple.com/design/human-interface-guidelines/design-principles)
 - [Apple HIG — Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility)
-- `raw/apple-hig/accessibility.md`, `raw/apple-hig/design-principles.md`, `raw/apple-hig/layout.md`
+- `https://developer.apple.com/design/human-interface-guidelines/accessibility`, `https://developer.apple.com/design/human-interface-guidelines/design-principles`, `https://developer.apple.com/design/human-interface-guidelines/layout`
 
 ## Related
 

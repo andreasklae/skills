@@ -2,7 +2,6 @@
 name: Icons
 type: foundation
 source: https://developer.apple.com/design/human-interface-guidelines/icons
-source_file: raw/apple-hig/icons.md
 updated: 2026-11-02
 ---
 
@@ -120,7 +119,7 @@ Names are SF Symbols; verify availability with `scripts/sfsymbols.py`.
 ## Sources
 
 - [Apple HIG — Icons](https://developer.apple.com/design/human-interface-guidelines/icons)
-- `raw/apple-hig/icons.md` › Best practices, Standard icons
+- `https://developer.apple.com/design/human-interface-guidelines/icons` › Best practices, Standard icons
 - [Apple HIG — SF Symbols](https://developer.apple.com/design/human-interface-guidelines/sf-symbols)
 - [Apple HIG — App icons](https://developer.apple.com/design/human-interface-guidelines/app-icons)
 

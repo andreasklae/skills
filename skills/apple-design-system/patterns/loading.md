@@ -2,7 +2,6 @@
 name: Loading
 type: pattern
 source: https://developer.apple.com/design/human-interface-guidelines/loading
-source_file: raw/apple-hig/loading.md
 updated: 2026-11-02
 ---
 

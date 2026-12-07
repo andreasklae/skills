@@ -2,7 +2,6 @@
 name: Data entry
 type: pattern
 source: https://developer.apple.com/design/human-interface-guidelines/entering-data
-source_file: raw/apple-hig/entering-data.md
 updated: 2026-11-02
 ---
 

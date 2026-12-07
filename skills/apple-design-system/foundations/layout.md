@@ -2,7 +2,6 @@
 name: Layout
 type: foundation
 source: https://developer.apple.com/design/human-interface-guidelines/layout
-source_file: raw/apple-hig/layout.md
 updated: 2026-11-02
 ---
 
@@ -108,7 +107,7 @@ than painting solid backgrounds behind controls.
 ## Sources
 
 - [Apple HIG — Layout](https://developer.apple.com/design/human-interface-guidelines/layout)
-- `raw/apple-hig/layout.md` › Visual hierarchy, Adaptability, Size classes, Guides and safe areas
+- `https://developer.apple.com/design/human-interface-guidelines/layout` › Visual hierarchy, Adaptability, Size classes, Guides and safe areas
 - [Apple HIG — Windows](https://developer.apple.com/design/human-interface-guidelines/windows)
 - [Apple HIG — Multitasking](https://developer.apple.com/design/human-interface-guidelines/multitasking)
 

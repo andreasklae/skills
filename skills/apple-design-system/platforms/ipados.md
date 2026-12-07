@@ -2,7 +2,6 @@
 name: iPadOS
 type: platform
 source: https://developer.apple.com/design/human-interface-guidelines/designing-for-ipados
-source_file: raw/apple-hig/designing-for-ipados.md
 updated: 2026-11-02
 ---
 
@@ -89,7 +88,7 @@ to use the space without assuming a single posture.
 ## Sources
 
 - [Apple HIG — Designing for iPadOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-ipados)
-- `raw/apple-hig/designing-for-ipados.md` › Discussion, Best practices
+- `https://developer.apple.com/design/human-interface-guidelines/designing-for-ipados` › Discussion, Best practices
 - [Apple HIG — Multitasking](https://developer.apple.com/design/human-interface-guidelines/multitasking)
 - [Apple HIG — Pointing devices](https://developer.apple.com/design/human-interface-guidelines/pointing-devices)
 - [Apple HIG — Apple Pencil and Scribble](https://developer.apple.com/design/human-interface-guidelines/apple-pencil-and-scribble)

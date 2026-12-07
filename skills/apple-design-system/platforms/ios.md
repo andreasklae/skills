@@ -2,7 +2,6 @@
 name: iOS
 type: platform
 source: https://developer.apple.com/design/human-interface-guidelines/designing-for-ios
-source_file: raw/apple-hig/designing-for-ios.md
 updated: 2026-11-02
 ---
 
@@ -81,7 +80,7 @@ iPhone Duo adds a second display and a fold. The principles do not change; the l
 
 - [Apple HIG — Designing for iOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-ios)
 - [Apple HIG — Designing for iPhone Duo](https://developer.apple.com/design/human-interface-guidelines/designing-for-iphone-duo)
-- `raw/apple-hig/designing-for-ios.md` › Discussion, Best practices
+- `https://developer.apple.com/design/human-interface-guidelines/designing-for-ios` › Discussion, Best practices
 - [Apple HIG — Layout](https://developer.apple.com/design/human-interface-guidelines/layout)
 
 ## Related

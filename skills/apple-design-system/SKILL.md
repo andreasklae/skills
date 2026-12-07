@@ -17,8 +17,9 @@ description: >
 # Apple Design System
 
 This is Apple's design system as a working wiki: application notes, not a summary to read once.
-The authority is Apple's own Human Interface Guidelines, mirrored under `raw/apple-hig/`. The
-pages here turn that guidance into decisions, numbers, and checks you can act on.
+The authority is Apple's own Human Interface Guidelines at
+<https://developer.apple.com/design/human-interface-guidelines/>, which this skill links to and
+does not copy. The pages here turn that guidance into decisions, numbers, and checks you can act on.
 
 ## Start here
 
@@ -215,9 +216,9 @@ Include only sections with content; Summary always appears. A strong design gets
 - **Cite it or label it as judgment.** Never invent a guideline or a symbol name.
 - **Speak the framework.** Say `BottomNavigationBar` when the user writes Flutter, `UITabBarController`
   when they write UIKit, `NavigationStack` when they write SwiftUI.
-- **Read the raw page when the decision is contested.** The curated page is a route, not a
-  replacement for Apple's wording. `raw/apple-hig/<slug>.md` is the mirror; the source URL is in
-  each page's frontmatter.
+- **Read Apple's page when the decision is contested.** The curated page is a route, not a
+  replacement for Apple's wording. Each page's `source` in its frontmatter is Apple's URL; add
+  `.md` to it (`…/human-interface-guidelines/<slug>.md`) to fetch Apple's text as Markdown.
 - **Do not flatten personality.** The guidelines make apps usable, not identical. If your fixes
   would leave the design indistinguishable from a template, you have gone too far. Read
   `craft/anti-generic.md`.
@@ -226,10 +227,10 @@ Include only sections with content; Summary always appears. A strong design gets
 
 ## Maintenance
 
-- `scripts/pull_hig.py` refreshes `raw/apple-hig/` from Apple's Markdown endpoints. Run it when
-  Apple updates the HIG, then update the affected curated pages and append to `log.md`.
+- When Apple updates the HIG, read the changed pages at their URLs, update the affected curated
+  pages and append to `log.md`.
 - `scripts/sfsymbols.py --categories` reads the local SF Symbols app; symbol availability changes
   with each SF Symbols release.
-- Every curated page has `source` and `source_file` in its frontmatter. If you change a rule,
+- Every curated page has `source` (Apple's URL) in its frontmatter. If you change a rule,
   change it where it is said and note the change in `log.md`.
 - The wiki index is `index.md`; the append-only record is `log.md`.

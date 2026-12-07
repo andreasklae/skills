@@ -2,7 +2,6 @@
 name: Text fields
 type: component
 source: https://developer.apple.com/design/human-interface-guidelines/text-fields
-source_file: raw/apple-hig/text-fields.md
 updated: 2026-11-02
 ---
 
@@ -105,7 +104,7 @@ Use a number formatter for numeric values; respect locale-specific decimal and g
 ## Sources
 
 - [Apple HIG — Text fields](https://developer.apple.com/design/human-interface-guidelines/text-fields)
-- `raw/apple-hig/text-fields.md` › Best practices, Platform considerations
+- `https://developer.apple.com/design/human-interface-guidelines/text-fields` › Best practices, Platform considerations
 - [Apple HIG — Entering data](https://developer.apple.com/design/human-interface-guidelines/entering-data)
 - [Apple HIG — Virtual keyboards](https://developer.apple.com/design/human-interface-guidelines/virtual-keyboards)
 

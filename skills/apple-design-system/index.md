@@ -1,8 +1,8 @@
 # Apple Design System — index
 
 This is the catalog. `SKILL.md` explains how to use the wiki. Each page below is an application
-note distilled from Apple's Human Interface Guidelines; the raw mirror of every HIG page is in
-`raw/apple-hig/`.
+note distilled from Apple's Human Interface Guidelines, and links to Apple's page it rests on
+(<https://developer.apple.com/design/human-interface-guidelines/>).
 
 ## Start here
 
@@ -84,10 +84,9 @@ note distilled from Apple's Human Interface Guidelines; the raw mirror of every 
 - [Platform conformance](checklists/platform-conformance.md) — iOS, iPadOS, and macOS conventions in one list.
 - [SF Symbols audit](checklists/sf-symbols-audit.md) — names, variants, weights, modes, animations, labels, trademarks.
 
-## Raw sources
+## Sources
 
-- [Source notes](raw/sources.md) — the three Apple URLs this wiki started from, retrieval dates, and the authority rule.
-- [HIG mirror](raw/index.md) — all 123 mirrored HIG pages, with links to Apple's originals.
+- [Source notes](sources.md) — where this wiki started, the authority rule, and where the SF Symbols metadata comes from.
 
 ## Scripts
 
@@ -96,4 +95,3 @@ note distilled from Apple's Human Interface Guidelines; the raw mirror of every 
 | `scripts/sfsymbols.py` | Search local SF Symbols by name, keyword, category, or availability; inspect a symbol; list categories. |
 | `scripts/render_symbol.swift` | Render an SF Symbol to PNG at a chosen size, weight, scale, and color. |
 | `scripts/contrast.py` | Compute WCAG contrast for two colors and check the 4.5:1 / 3:1 thresholds. |
-| `scripts/pull_hig.py` | Refresh the HIG mirror from Apple's Markdown endpoints. |

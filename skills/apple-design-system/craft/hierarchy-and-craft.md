@@ -2,7 +2,6 @@
 name: Hierarchy and craft
 type: craft
 source: https://developer.apple.com/design/human-interface-guidelines/design-principles
-source_file: raw/apple-hig/design-principles.md
 updated: 2026-11-02
 ---
 
@@ -146,8 +145,8 @@ most often left to the framework's defaults.
 - [Apple HIG — Layout](https://developer.apple.com/design/human-interface-guidelines/layout)
 - [Apple HIG — Typography](https://developer.apple.com/design/human-interface-guidelines/typography)
 - [Apple HIG — Color](https://developer.apple.com/design/human-interface-guidelines/color)
-- `raw/apple-hig/design-principles.md` › Craft
-- `raw/apple-hig/layout.md` › Visual hierarchy
+- `https://developer.apple.com/design/human-interface-guidelines/design-principles` › Craft
+- `https://developer.apple.com/design/human-interface-guidelines/layout` › Visual hierarchy
 
 ## Related
 

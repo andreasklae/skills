@@ -2,7 +2,6 @@
 name: SF Symbols
 type: foundation
 source: https://developer.apple.com/design/human-interface-guidelines/sf-symbols
-source_file: raw/apple-hig/sf-symbols.md
 updated: 2026-11-02
 ---
 
@@ -204,7 +203,7 @@ Image(systemName: "sparkles")
 ## Sources
 
 - [Apple HIG — SF Symbols](https://developer.apple.com/design/human-interface-guidelines/sf-symbols)
-- `raw/apple-hig/sf-symbols.md` › Rendering modes, Gradients, Variable color, Weights and scales, Design variants, Animations, Custom symbols
+- `https://developer.apple.com/design/human-interface-guidelines/sf-symbols` › Rendering modes, Gradients, Variable color, Weights and scales, Design variants, Animations, Custom symbols
 - Local metadata: `/Applications/SF Symbols.app/Contents/Resources/Metadata/`
 - [Apple — SF Symbols](https://developer.apple.com/sf-symbols/)
 

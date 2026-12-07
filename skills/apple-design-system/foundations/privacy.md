@@ -2,7 +2,6 @@
 name: Privacy
 type: foundation
 source: https://developer.apple.com/design/human-interface-guidelines/privacy
-source_file: raw/apple-hig/privacy.md
 updated: 2026-11-02
 ---
 
@@ -124,7 +123,7 @@ in every language.
 ## Sources
 
 - [Apple HIG — Privacy](https://developer.apple.com/design/human-interface-guidelines/privacy)
-- `raw/apple-hig/privacy.md` › Best practices, Requesting permission, Pre-alert screens, Tracking requests, Location button, Protecting data
+- `https://developer.apple.com/design/human-interface-guidelines/privacy` › Best practices, Requesting permission, Pre-alert screens, Tracking requests, Location button, Protecting data
 - [Apple HIG — Managing accounts](https://developer.apple.com/design/human-interface-guidelines/managing-accounts)
 - [Apple HIG — Sign in with Apple](https://developer.apple.com/design/human-interface-guidelines/sign-in-with-apple)
 

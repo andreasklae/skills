@@ -2,7 +2,6 @@
 name: Writing
 type: foundation
 source: https://developer.apple.com/design/human-interface-guidelines/writing
-source_file: raw/apple-hig/writing.md
 updated: 2026-11-02
 ---
 
@@ -116,7 +115,7 @@ timely updates outside the app; do not send one to tell someone to open the app.
 ## Sources
 
 - [Apple HIG — Writing](https://developer.apple.com/design/human-interface-guidelines/writing)
-- `raw/apple-hig/writing.md` › Getting started, Best practices
+- `https://developer.apple.com/design/human-interface-guidelines/writing` › Getting started, Best practices
 - [Apple HIG — Alerts](https://developer.apple.com/design/human-interface-guidelines/alerts)
 - [Apple HIG — Notifications](https://developer.apple.com/design/human-interface-guidelines/notifications)
 

@@ -2,7 +2,6 @@
 name: Sheets and alerts
 type: component
 source: https://developer.apple.com/design/human-interface-guidelines/sheets
-source_file: raw/apple-hig/sheets.md
 updated: 2026-11-02
 ---
 

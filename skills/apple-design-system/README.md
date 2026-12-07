@@ -17,8 +17,8 @@ an accessibility problem, or finding the right SF Symbol.
 | `craft/` | Anti-generic design and hierarchy/craft |
 | `decisions/` | Six ADR-style decisions with context and consequences |
 | `checklists/` | Design review, accessibility audit, platform conformance, SF Symbols audit |
-| `raw/apple-hig/` | 123 HIG pages mirrored from Apple's Markdown endpoints |
-| `scripts/` | SF Symbols lookup, symbol renderer, contrast calculator, HIG refresh |
+| `sources.md` | Where the wiki comes from, and why Apple's pages are the authority |
+| `scripts/` | SF Symbols lookup, symbol renderer, contrast calculator |
 
 ## Install
 
@@ -41,17 +41,13 @@ Preview a symbol:
 swift scripts/render_symbol.swift square.and.arrow.up /tmp/share.png --size 128 --color systemBlue
 ```
 
-## Refresh the HIG mirror
+## Apple's pages
 
-```bash
-python3 scripts/pull_hig.py
-```
-
-Apple publishes Markdown at `https://developer.apple.com/design/human-interface-guidelines/<slug>.md`.
-The script fetches every slug in `scripts/hig-slugs.txt`, removes images and Apple's footer, and
-regenerates `raw/index.md`.
+Every curated page links the HIG page it rests on. Apple publishes each as Markdown at
+`https://developer.apple.com/design/human-interface-guidelines/<slug>.md`, which is how an agent
+reads Apple's own wording when a decision is contested.
 
 ## Sources and license
 
-The HIG text and SF Symbols belong to Apple Inc. The mirror is reproduced for AI-assisted design
-work, with a source link on every page. This project is not affiliated with or endorsed by Apple.
+The HIG and SF Symbols belong to Apple Inc. This skill links to them rather than copying them, and
+is not affiliated with or endorsed by Apple. See [sources.md](sources.md).

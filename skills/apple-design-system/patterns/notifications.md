@@ -2,7 +2,6 @@
 name: Notifications
 type: pattern
 source: https://developer.apple.com/design/human-interface-guidelines/notifications
-source_file: raw/apple-hig/notifications.md
 updated: 2026-11-02
 ---
 
@@ -94,8 +93,8 @@ predict who will see the lock screen.
 
 - [Apple HIG — Notifications](https://developer.apple.com/design/human-interface-guidelines/notifications)
 - [Apple HIG — Managing notifications](https://developer.apple.com/design/human-interface-guidelines/managing-notifications)
-- `raw/apple-hig/notifications.md` › Best practices, Content, Notification actions, Badging
-- `raw/apple-hig/managing-notifications.md` › Best practices, Sending marketing notifications
+- `https://developer.apple.com/design/human-interface-guidelines/notifications` › Best practices, Content, Notification actions, Badging
+- `https://developer.apple.com/design/human-interface-guidelines/managing-notifications` › Best practices, Sending marketing notifications
 
 ## Related
 

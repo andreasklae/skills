@@ -2,7 +2,6 @@
 name: Buttons
 type: component
 source: https://developer.apple.com/design/human-interface-guidelines/buttons
-source_file: raw/apple-hig/buttons.md
 updated: 2026-11-02
 ---
 
@@ -101,7 +100,7 @@ width stable, and change the label to say what is happening.
 ## Sources
 
 - [Apple HIG — Buttons](https://developer.apple.com/design/human-interface-guidelines/buttons)
-- `raw/apple-hig/buttons.md` › Best practices, Style, Content, Role, Platform considerations
+- `https://developer.apple.com/design/human-interface-guidelines/buttons` › Best practices, Style, Content, Role, Platform considerations
 - [Apple HIG — Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility)
 
 ## Related

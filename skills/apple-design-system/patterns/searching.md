@@ -2,7 +2,6 @@
 name: Searching
 type: pattern
 source: https://developer.apple.com/design/human-interface-guidelines/searching
-source_file: raw/apple-hig/searching.md
 updated: 2026-11-02
 ---
 
@@ -91,7 +90,7 @@ filters in the results area, not as a hidden mode.
 
 - [Apple HIG — Searching](https://developer.apple.com/design/human-interface-guidelines/searching)
 - [Apple HIG — Search fields](https://developer.apple.com/design/human-interface-guidelines/search-fields)
-- `raw/apple-hig/searching.md` › Best practices, Systemwide search
+- `https://developer.apple.com/design/human-interface-guidelines/searching` › Best practices, Systemwide search
 
 ## Related
 

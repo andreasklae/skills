@@ -2,7 +2,6 @@
 name: Anti-generic
 type: craft
 source: https://developer.apple.com/design/human-interface-guidelines/branding
-source_file: raw/apple-hig/branding.md
 updated: 2026-11-02
 ---
 
@@ -134,8 +133,8 @@ it, it was decoration.
 
 - [Apple HIG — Branding](https://developer.apple.com/design/human-interface-guidelines/branding)
 - [Apple HIG — Design principles](https://developer.apple.com/design/human-interface-guidelines/design-principles) › Craft, Delight
-- `raw/apple-hig/branding.md` › Best practices
-- `raw/apple-hig/design-principles.md` › Craft, Delight
+- `https://developer.apple.com/design/human-interface-guidelines/branding` › Best practices
+- `https://developer.apple.com/design/human-interface-guidelines/design-principles` › Craft, Delight
 
 ## Related
 

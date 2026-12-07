@@ -2,7 +2,6 @@
 name: Platform conformance
 type: checklist
 source: https://developer.apple.com/design/human-interface-guidelines/designing-for-ios
-source_file: raw/apple-hig/designing-for-ios.md
 updated: 2026-11-02
 ---
 

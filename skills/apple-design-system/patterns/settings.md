@@ -2,7 +2,6 @@
 name: Settings
 type: pattern
 source: https://developer.apple.com/design/human-interface-guidelines/settings
-source_file: raw/apple-hig/settings.md
 updated: 2026-11-02
 ---
 
@@ -83,7 +82,7 @@ appearance; read the locale. Do not make people type what the system already kno
 ## Sources
 
 - [Apple HIG — Settings](https://developer.apple.com/design/human-interface-guidelines/settings)
-- `raw/apple-hig/settings.md` › Best practices, General settings
+- `https://developer.apple.com/design/human-interface-guidelines/settings` › Best practices, General settings
 - [Apple HIG — Preferences](https://developer.apple.com/design/human-interface-guidelines/settings)
 
 ## Related

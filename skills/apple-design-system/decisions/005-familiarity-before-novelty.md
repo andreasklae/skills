@@ -4,7 +4,6 @@ type: decision
 date: 2026-11-02
 status: accepted
 source: https://developer.apple.com/design/human-interface-guidelines/design-principles
-source_file: raw/apple-hig/design-principles.md
 ---
 
 # 005 — Familiarity before novelty

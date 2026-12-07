@@ -2,7 +2,6 @@
 name: macOS
 type: platform
 source: https://developer.apple.com/design/human-interface-guidelines/designing-for-macos
-source_file: raw/apple-hig/designing-for-macos.md
 updated: 2026-11-02
 ---
 
@@ -102,7 +101,7 @@ resize, and the menu bar should tell the truth about what the app can do.
 ## Sources
 
 - [Apple HIG — Designing for macOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-macos)
-- `raw/apple-hig/designing-for-macos.md` › Discussion, Best practices
+- `https://developer.apple.com/design/human-interface-guidelines/designing-for-macos` › Discussion, Best practices
 - [Apple HIG — The menu bar](https://developer.apple.com/design/human-interface-guidelines/the-menu-bar)
 - [Apple HIG — Windows](https://developer.apple.com/design/human-interface-guidelines/windows)
 - [Apple HIG — Settings](https://developer.apple.com/design/human-interface-guidelines/settings)

@@ -2,7 +2,6 @@
 name: Dark Mode
 type: foundation
 source: https://developer.apple.com/design/human-interface-guidelines/dark-mode
-source_file: raw/apple-hig/dark-mode.md
 updated: 2026-11-02
 ---
 
@@ -83,7 +82,7 @@ background pairs, strive for 7:1, especially for small text.
 ## Sources
 
 - [Apple HIG — Dark Mode](https://developer.apple.com/design/human-interface-guidelines/dark-mode)
-- `raw/apple-hig/dark-mode.md` › Best practices, Dark Mode colors, Icons and images, Text
+- `https://developer.apple.com/design/human-interface-guidelines/dark-mode` › Best practices, Dark Mode colors, Icons and images, Text
 - [Apple HIG — Color](https://developer.apple.com/design/human-interface-guidelines/color)
 
 ## Related

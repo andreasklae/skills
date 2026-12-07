@@ -2,7 +2,6 @@
 name: Principles
 type: foundation
 source: https://developer.apple.com/design/human-interface-guidelines/design-principles
-source_file: raw/apple-hig/design-principles.md
 updated: 2026-11-02
 ---
 
@@ -136,7 +135,7 @@ whimsy on every screen.
 ## Sources
 
 - [Apple HIG — Design principles](https://developer.apple.com/design/human-interface-guidelines/design-principles)
-- `raw/apple-hig/design-principles.md` › Purpose, Agency, Responsibility, Familiarity, Flexibility, Simplicity, Craft, Delight
+- `https://developer.apple.com/design/human-interface-guidelines/design-principles` › Purpose, Agency, Responsibility, Familiarity, Flexibility, Simplicity, Craft, Delight
 
 ## Related
 

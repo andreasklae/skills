@@ -2,7 +2,6 @@
 name: SF Symbols audit
 type: checklist
 source: https://developer.apple.com/design/human-interface-guidelines/sf-symbols
-source_file: raw/apple-hig/sf-symbols.md
 updated: 2026-11-02
 ---
 
@@ -74,7 +73,7 @@ against the local library; do not trust memory.
 
 - [Apple HIG — SF Symbols](https://developer.apple.com/design/human-interface-guidelines/sf-symbols)
 - [Apple HIG — Icons](https://developer.apple.com/design/human-interface-guidelines/icons)
-- `raw/apple-hig/sf-symbols.md` › Rendering modes, Weights and scales, Design variants, Animations, Custom symbols
+- `https://developer.apple.com/design/human-interface-guidelines/sf-symbols` › Rendering modes, Weights and scales, Design variants, Animations, Custom symbols
 - Local metadata: `/Applications/SF Symbols.app/Contents/Resources/Metadata/`
 
 ## Related

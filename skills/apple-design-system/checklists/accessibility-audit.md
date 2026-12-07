@@ -2,7 +2,6 @@
 name: Accessibility audit
 type: checklist
 source: https://developer.apple.com/design/human-interface-guidelines/accessibility
-source_file: raw/apple-hig/accessibility.md
 updated: 2026-11-02
 ---
 
@@ -89,7 +88,7 @@ A complete pass. Every unchecked item is a finding; accessibility failures are C
 ## Sources
 
 - [Apple HIG — Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility)
-- `raw/apple-hig/accessibility.md` › Vision, Hearing, Mobility, Speech, Cognitive
+- `https://developer.apple.com/design/human-interface-guidelines/accessibility` › Vision, Hearing, Mobility, Speech, Cognitive
 - [Apple HIG — Typography](https://developer.apple.com/design/human-interface-guidelines/typography)
 - [Apple HIG — Color](https://developer.apple.com/design/human-interface-guidelines/color)
 

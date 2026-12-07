@@ -2,7 +2,6 @@
 name: Materials
 type: foundation
 source: https://developer.apple.com/design/human-interface-guidelines/materials
-source_file: raw/apple-hig/materials.md
 updated: 2026-11-02
 ---
 
@@ -102,7 +101,7 @@ based on what the surface must do, not on which looks lighter.
 ## Sources
 
 - [Apple HIG — Materials](https://developer.apple.com/design/human-interface-guidelines/materials)
-- `raw/apple-hig/materials.md` › Liquid Glass, Standard materials
+- `https://developer.apple.com/design/human-interface-guidelines/materials` › Liquid Glass, Standard materials
 - [Apple HIG — Color](https://developer.apple.com/design/human-interface-guidelines/color) › Liquid Glass color
 
 ## Related

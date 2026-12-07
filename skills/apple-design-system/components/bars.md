@@ -2,7 +2,6 @@
 name: Bars
 type: component
 source: https://developer.apple.com/design/human-interface-guidelines/tab-bars
-source_file: raw/apple-hig/tab-bars.md
 updated: 2026-11-02
 ---
 

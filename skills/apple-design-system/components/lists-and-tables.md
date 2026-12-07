@@ -2,7 +2,6 @@
 name: Lists and tables
 type: component
 source: https://developer.apple.com/design/human-interface-guidelines/lists-and-tables
-source_file: raw/apple-hig/lists-and-tables.md
 updated: 2026-11-02
 ---
 
@@ -126,7 +125,7 @@ demands it, but the rhythm should remain readable.
 ## Sources
 
 - [Apple HIG — Lists and tables](https://developer.apple.com/design/human-interface-guidelines/lists-and-tables)
-- `raw/apple-hig/lists-and-tables.md` › Best practices, Content, Style, Platform considerations
+- `https://developer.apple.com/design/human-interface-guidelines/lists-and-tables` › Best practices, Content, Style, Platform considerations
 - [Apple HIG — Collections](https://developer.apple.com/design/human-interface-guidelines/collections)
 - [Apple HIG — Outline views](https://developer.apple.com/design/human-interface-guidelines/outline-views)
 

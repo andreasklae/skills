@@ -2,7 +2,6 @@
 name: Feedback
 type: pattern
 source: https://developer.apple.com/design/human-interface-guidelines/feedback
-source_file: raw/apple-hig/feedback.md
 updated: 2026-11-02
 ---
 

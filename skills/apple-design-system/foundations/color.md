@@ -2,7 +2,6 @@
 name: Color
 type: foundation
 source: https://developer.apple.com/design/human-interface-guidelines/color
-source_file: raw/apple-hig/color.md
 updated: 2026-11-02
 ---
 
@@ -122,7 +121,7 @@ in code (`color.surface`, `color.content.secondary`), never the hex.
 ## Sources
 
 - [Apple HIG — Color](https://developer.apple.com/design/human-interface-guidelines/color)
-- `raw/apple-hig/color.md` › Best practices, Inclusive color, System colors, Liquid Glass color, Color management
+- `https://developer.apple.com/design/human-interface-guidelines/color` › Best practices, Inclusive color, System colors, Liquid Glass color, Color management
 - [Apple HIG — Dark Mode](https://developer.apple.com/design/human-interface-guidelines/dark-mode)
 - [Apple HIG — Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility)
 

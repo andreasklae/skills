@@ -4,7 +4,6 @@ type: decision
 date: 2026-11-02
 status: accepted
 source: https://developer.apple.com/design/human-interface-guidelines/typography
-source_file: raw/apple-hig/typography.md
 ---
 
 # 003 — System type and Dynamic Type

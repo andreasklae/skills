@@ -42,5 +42,10 @@ Or add the marketplace once with `/plugin marketplace add andreasklae/skills` an
 `obsidian-cli` started from the skill of the same name in
 [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) (MIT, its notice in
 [`skills/obsidian-cli/LICENSE`](skills/obsidian-cli/LICENSE)), and has been extended since.
-`apple-design-system` mirrors Apple's Human Interface Guidelines; that text belongs to Apple
-Inc. (see its [README](skills/apple-design-system/README.md#sources-and-license)).
+`apple-design-system` rests on Apple's Human Interface Guidelines, which belong to Apple Inc.; it
+links to Apple's pages and copies none of their text (see its
+[sources](skills/apple-design-system/sources.md)).
+
+## License
+
+[MIT](LICENSE), except where a skill's folder carries its own notice.

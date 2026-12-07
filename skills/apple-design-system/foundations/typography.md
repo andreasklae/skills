@@ -2,7 +2,6 @@
 name: Typography
 type: foundation
 source: https://developer.apple.com/design/human-interface-guidelines/typography
-source_file: raw/apple-hig/typography.md
 updated: 2026-11-02
 ---
 
@@ -61,7 +60,7 @@ match exactly.
 | Caption 2 | Regular | 11 pt | 13 pt | Semibold |
 
 macOS defaults are smaller: Body 13 pt, Headline 13 pt bold, Title 1 22 pt, Large Title 26 pt.
-The full tables for every Dynamic Type size are in `raw/apple-hig/typography.md` › Specifications.
+The full tables for every Dynamic Type size are in `https://developer.apple.com/design/human-interface-guidelines/typography` › Specifications.
 
 **macOS does not support Dynamic Type.** On the Mac, use system text styles and dynamic system
 font variants, and test with the accessibility display and text-size settings. Do not promise an
@@ -135,7 +134,7 @@ Custom fonts are allowed, but they inherit obligations:
 ## Sources
 
 - [Apple HIG — Typography](https://developer.apple.com/design/human-interface-guidelines/typography)
-- `raw/apple-hig/typography.md` › Ensuring legibility, Conveying hierarchy, Using system fonts, Using custom fonts, Supporting Dynamic Type, Specifications
+- `https://developer.apple.com/design/human-interface-guidelines/typography` › Ensuring legibility, Conveying hierarchy, Using system fonts, Using custom fonts, Supporting Dynamic Type, Specifications
 - [Apple HIG — SF Symbols](https://developer.apple.com/design/human-interface-guidelines/sf-symbols)
 
 ## Related

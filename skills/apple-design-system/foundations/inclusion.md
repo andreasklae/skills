@@ -2,7 +2,6 @@
 name: Inclusion
 type: foundation
 source: https://developer.apple.com/design/human-interface-guidelines/inclusion
-source_file: raw/apple-hig/inclusion.md
 updated: 2026-11-02
 ---
 
@@ -83,7 +82,7 @@ half.
 ## Sources
 
 - [Apple HIG — Inclusion](https://developer.apple.com/design/human-interface-guidelines/inclusion)
-- `raw/apple-hig/inclusion.md` › Inclusive by design, Welcoming language, Gender identity, People and settings, Avoiding stereotypes
+- `https://developer.apple.com/design/human-interface-guidelines/inclusion` › Inclusive by design, Welcoming language, Gender identity, People and settings, Avoiding stereotypes
 - [Apple Style Guide — Writing inclusively](https://help.apple.com/applestyleguide/#/apdcb2a65d68)
 
 ## Related

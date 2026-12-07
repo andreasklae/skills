@@ -4,7 +4,6 @@ type: decision
 date: 2026-11-02
 status: accepted
 source: https://developer.apple.com/design/human-interface-guidelines/color
-source_file: raw/apple-hig/color.md
 ---
 
 # 002 — Semantic colors

@@ -2,7 +2,6 @@
 name: Motion
 type: foundation
 source: https://developer.apple.com/design/human-interface-guidelines/motion
-source_file: raw/apple-hig/motion.md
 updated: 2026-11-02
 ---
 
@@ -103,7 +102,7 @@ constant decoration.
 ## Sources
 
 - [Apple HIG — Motion](https://developer.apple.com/design/human-interface-guidelines/motion)
-- `raw/apple-hig/motion.md` › Best practices, Providing feedback, Leveraging platform capabilities
+- `https://developer.apple.com/design/human-interface-guidelines/motion` › Best practices, Providing feedback, Leveraging platform capabilities
 - [Apple HIG — SF Symbols](https://developer.apple.com/design/human-interface-guidelines/sf-symbols) › Animations
 - [Apple HIG — Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility) › Cognitive
 

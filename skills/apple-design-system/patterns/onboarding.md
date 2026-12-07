@@ -2,7 +2,6 @@
 name: Onboarding
 type: pattern
 source: https://developer.apple.com/design/human-interface-guidelines/onboarding
-source_file: raw/apple-hig/onboarding.md
 updated: 2026-11-02
 ---
 

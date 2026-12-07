@@ -2,7 +2,6 @@
 name: App icons
 type: foundation
 source: https://developer.apple.com/design/human-interface-guidelines/app-icons
-source_file: raw/apple-hig/app-icons.md
 updated: 2026-11-02
 ---
 
@@ -99,7 +98,7 @@ available from Apple Design Resources.
 ## Sources
 
 - [Apple HIG — App icons](https://developer.apple.com/design/human-interface-guidelines/app-icons)
-- `raw/apple-hig/app-icons.md` › Layer design, Icon formats, Icon shape, Design, Visual effects, Appearances
+- `https://developer.apple.com/design/human-interface-guidelines/app-icons` › Layer design, Icon formats, Icon shape, Design, Visual effects, Appearances
 - [Apple — Icon Composer](https://developer.apple.com/icon-composer/)
 - [Apple Design Resources](https://developer.apple.com/design/resources/)
 

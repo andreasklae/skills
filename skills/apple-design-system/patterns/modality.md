@@ -2,7 +2,6 @@
 name: Modality
 type: pattern
 source: https://developer.apple.com/design/human-interface-guidelines/modality
-source_file: raw/apple-hig/modality.md
 updated: 2026-11-02
 ---
 

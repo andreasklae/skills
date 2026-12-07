@@ -1,7 +1,7 @@
 ---
 name: System rules
 type: craft
-source: Claudex's design language (brain/wiki/concepts/design-language.md in the Claudex repo), built on the HIG pages this wiki mirrors
+source: Claudex's design language (brain/wiki/concepts/design-language.md in the Claudex repo), built on the HIG pages this wiki cites
 updated: 2026-11-09
 ---
 
@@ -12,7 +12,7 @@ The HIG says what a good screen looks like. These rules are about keeping a whol
 tech, 2026-11) and are written to apply to any project. Each says what it protects against; break one only where
 that reason does not reach your case, and say so.
 
-**Provenance.** *[HIG]* rests on Apple's guidance (cited pages in `raw/apple-hig/`). *[judgement]* is ours: tested
+**Provenance.** *[HIG]* rests on Apple's guidance (cited by Apple's URL). *[judgement]* is ours: tested
 in one app, not Apple's word. Numbers marked *(Claudex)* are that app's choices, not requirements.
 
 ## 1. The physical model

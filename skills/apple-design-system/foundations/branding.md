@@ -2,7 +2,6 @@
 name: Branding
 type: foundation
 source: https://developer.apple.com/design/human-interface-guidelines/branding
-source_file: raw/apple-hig/branding.md
 updated: 2026-11-02
 ---
 
@@ -78,7 +77,7 @@ If you need a welcome moment, put it at the start of onboarding.
 ## Sources
 
 - [Apple HIG — Branding](https://developer.apple.com/design/human-interface-guidelines/branding)
-- `raw/apple-hig/branding.md` › Best practices
+- `https://developer.apple.com/design/human-interface-guidelines/branding` › Best practices
 - [Apple HIG — Color](https://developer.apple.com/design/human-interface-guidelines/color)
 - [Apple HIG — Typography](https://developer.apple.com/design/human-interface-guidelines/typography)
 

@@ -4,7 +4,6 @@ type: decision
 date: 2026-11-02
 status: accepted
 source: https://developer.apple.com/design/human-interface-guidelines/materials
-source_file: raw/apple-hig/materials.md
 ---
 
 # 004 — Liquid Glass is functional

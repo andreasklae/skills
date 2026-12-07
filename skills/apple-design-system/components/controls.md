@@ -2,7 +2,6 @@
 name: Controls
 type: component
 source: https://developer.apple.com/design/human-interface-guidelines/toggles
-source_file: raw/apple-hig/toggles.md
 updated: 2026-11-02
 ---
 
