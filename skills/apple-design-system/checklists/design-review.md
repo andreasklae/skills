@@ -61,6 +61,7 @@ macOS:
 
 - [ ] One primary thing per screen; hierarchy is obvious when squinting.
 - [ ] Spacing comes from a small scale; related edges align; nested radii are concentric.
+- [ ] Every shadow follows its shape: no square corner past a rounded one (light appearance, zoomed on the corners; `craft/system-rules.md`).
 - [ ] Siblings sharing a place (stacked cards, rows) have one inset and one corner, set by their container (`craft/system-rules.md`).
 - [ ] At the narrowest window, crowded, nothing overflows: rows drop words before icons; text ellipsizes; stacks scroll.
 - [ ] States and choices are pictures (icon, figure, diagram) with the sentence in the tip; every action has an icon that means it, the same one everywhere.

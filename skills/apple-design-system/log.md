@@ -38,3 +38,14 @@ Added the 45° clearance calculation for rectangular content to craft/system-rul
 
 - Summary: Removed the verbatim mirror of 123 HIG pages (`raw/apple-hig/`, `raw/index.md`) and its refresh script (`scripts/pull_hig.py`, `scripts/hig-slugs.txt`), so the skill restates none of Apple's text and stands alone in a public repository. Every citation of a mirrored page now links Apple's URL (61 distinct pages, each checked to answer at `<url>.md`); `source_file` in frontmatter is gone, `source` is Apple's URL. `raw/sources.md` moved to `sources.md`. Older entries above still name `raw/` paths: they say what was true then.
 - Touched: `SKILL.md`, `index.md`, `README.md`, `sources.md`, every curated page that cited the mirror
+
+## 2026-12-16 | update | Nothing square cuts a shadow
+
+- Source: Betty's postmortem `2026-12-16-a-shadow-clipped-square` (three occurrences: the desktop browser's
+  switch, 2026-11-24; the Quick window's edge, 2026-12; the phone composer's collapse clip, 2026-12-16).
+- Summary: New rule in `craft/system-rules.md` § Geometry: a rounded shape's shadow is cut square by any clip or
+  edge at its bounding box; clip to the shape, leave room outside the shadow's reach, or drop the shadow; a
+  hiding clip applies only while it hides; check in light appearance. A matching line in the design-review
+  checklist's craft lens.
+- Touched: `craft/system-rules.md`, `checklists/design-review.md`
+

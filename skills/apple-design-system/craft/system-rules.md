@@ -40,6 +40,15 @@ in one app, not Apple's word. Numbers marked *(Claudex)* are that app's choices,
 - **One interval per container.** A container's inset and the gap between its children are one value. Two
   spacings that belong together are equal or clearly different (one at least twice the other). *[judgement]*
 - **Nothing pokes out** of a rounded parent; a child flush with an edge takes the parent's radius there. *[HIG]*
+- **Nothing square cuts a shadow.** A rounded shape that casts a shadow (a drop shadow, a glow, the shadow
+  Liquid Glass draws for itself) paints outside its own edge. Whatever clips at the shape's bounding box (a parent's
+  `overflow: hidden`, SwiftUI's `.clipped()` or a `Rectangle` clip, a window or view edge flush with the shape) cuts
+  that shadow along straight lines, and past the curve the box's corner shows as a faint square. Clip to the shape
+  itself, or leave the clip standing outside the shadow's reach (its blur radius plus its offset; system glass on
+  iOS and macOS needs about 32pt, measured), or give the shape no shadow and let a border separate it. A clip that
+  exists only to hide something (a collapsed view at zero height) applies only while it hides. Look in light
+  appearance, zoomed in on a corner: that is where such a shadow shows. *[judgement; geometry]* Protects against a
+  fault that is invisible in dark mode and returns each time a container is wrapped in a clip for an unrelated reason.
 - **The container gives its children their geometry.** Where several elements share a place (cards stacked above a
   composer, rows in a list), the place sets their inset, nested corner and side padding, and a child's own
   margins and radius are overruled. *[judgement]* Protects against siblings drifting apart one change at a time:
