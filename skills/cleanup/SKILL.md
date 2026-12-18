@@ -31,6 +31,21 @@ what it protects against. Sweep for the old names, paths and values and read eve
 hit. Where the repo keeps a wiki or brain, strengthen it: a page if the work earned
 one, links both ways, its index, its lint or check.
 
+**One connection while the work is fresh.** If this project keeps a brain, use a
+page you worked with to check one possible missing link. In Betty, from the
+project root, try `betty memory nominations . --page "relative/path.md"`
+when available. Older versions may return the whole project's shortlist.
+Consider only a pair touching that page and relevant to this work. Read both
+ends before judging. If no pair fits, stop here and continue with the checks.
+
+If one page would help a future reader of the other, add a contextual link
+where they would need it and verify the destination. Follow the brain's rules.
+In Betty, after verifying a nominated link, record it with
+`betty memory linked "<exact pair id>" "why"`. Use `betty memory dismiss`
+with the exact id and a reason only for clear coincidences. Leave uncertain
+pairs open. A shared session alone proves little. Keep this to one pair and
+skip it when the task is read-only or the brain is out of scope.
+
 **Find the checks, then run them.** Look on purpose for every check the repo has
 (pre-commit hook, CI workflow, tests, lint, typecheck, format, its own scripts) so
 none is missed. Never skip a hook. A failure in your work, fix; one elsewhere, report.

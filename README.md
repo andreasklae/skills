@@ -8,7 +8,7 @@ and `description`, then the instructions) and whatever files it reads or runs.
 | --- | --- |
 | [`apple-design-system`](skills/apple-design-system) | Apple's Human Interface Guidelines as a wiki for designing, building, reviewing and fixing interfaces on Apple platforms, with SF Symbols lookup and a contrast calculator. |
 | [`at-ease`](skills/at-ease) | Switch from working to conversation: clear, less technical, reflective replies; looking rather than doing until asked for work again. |
-| [`cleanup`](skills/cleanup) | The work is done; leave it tidy. Update the docs, run the checks, commit and push, update tickets, clear away scratch, and report briefly. |
+| [`cleanup`](skills/cleanup) | The work is done; leave it tidy. Update the docs, check one relevant brain connection where applicable, run the checks, commit and push, update tickets, clear away scratch, and report briefly. |
 | [`obsidian-cli`](skills/obsidian-cli) | Work with Obsidian vaults through the Obsidian CLI: link-aware moves, backlinks, properties, tasks, Bases, Sync, and plugin and theme development. |
 | [`postmortem`](skills/postmortem) | Write down what went wrong and why, why this fix, and what in the agent's environment would have caught it sooner. |
 | [`surgical`](skills/surgical) | Work like a surgeon on existing code: find the root cause, fix it in place, leave nothing stale, update the docs where they stand. |
