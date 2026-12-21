@@ -4,7 +4,7 @@
     "name": "andreasklae"
   },
   "metadata": {
-    "description": "Agent skills for working well: how to fix, tidy up, write postmortems, design for Apple platforms and use Obsidian",
+    "description": "Agent skills for working well: how to fix, tidy up, write postmortems and design for Apple platforms",
     "version": "1.0.0"
   },
   "plugins": [
@@ -28,13 +28,6 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/cleanup"]
-    },
-    {
-      "name": "obsidian-cli",
-      "description": "Manage Obsidian vaults and develop plugins and themes with the Obsidian CLI",
-      "source": "./",
-      "strict": false,
-      "skills": ["./skills/obsidian-cli"]
     },
     {
       "name": "postmortem",
