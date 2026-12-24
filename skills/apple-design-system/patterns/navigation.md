@@ -54,6 +54,18 @@ genuinely complex.
 - Reserve badges for critical information. A badge on every tab means nothing.
 - Do not apply a similar color to tab labels and colorful content behind the bar.
 
+## Titles
+
+- A title says where people are. Name the view, never the app, and aim for under 15 characters so the controls
+  beside it have room. *[HIG, toolbars]*
+- On iPhone and iPad a large title orients people at the top of a view and becomes a standard title as they
+  scroll. *[HIG, toolbars]*
+- Apple gives a large title's size and line height ([typography](../foundations/typography.md)), not its margins.
+  *[Judgement]* Give it no padding of its own: put it on the same leading edge as the content under it, let the
+  line height be its row, and leave less space below it than between groups, so it reads as that content's title.
+- *[Judgement]* When a name does not fit, shrink the controls beside it first, then wrap it to a second line.
+  Cut it last.
+
 ## Toolbars
 
 - Choose items deliberately. Every item competes for attention and space.

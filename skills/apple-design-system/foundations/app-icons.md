@@ -47,6 +47,18 @@ available from Apple Design Resources.
 - Keep primary content centered so corner rounding and masking do not crop it. Use Apple's icon
   grids from Apple Design Resources.
 
+### Drawing the shape yourself
+
+When you show an icon outside the system's own mask (a web page, a list of apps, a favicon as a tile):
+
+- *[Judgement, by geometry]* A superellipse `|x|ⁿ + |y|ⁿ = 1` with n = 5 over the whole square is a close match: its
+  corner cuts in 13% of half the side, as a 22.4% rounded corner does, but with no point where the curve starts. In
+  CSS: `border-radius: 50%; corner-shape: superellipse(2.3)` (the argument is log₂ n), with
+  `border-radius: 22.5%` where `corner-shape` is missing.
+- No outline: a full-bleed icon has its own edge. A mark on a transparent ground needs a plate, with the mark inset
+  so the mask does not touch it. *[Judgement]*
+- Start from square, unmasked art. Masking an already rounded picture shows two curves.
+
 ## Design
 
 - **Embrace simplicity.** A single concept, a minimal number of shapes, and a simple background

@@ -49,3 +49,9 @@ Added the 45° clearance calculation for rectangular content to craft/system-rul
   checklist's craft lens.
 - Touched: `craft/system-rules.md`, `checklists/design-review.md`
 
+
+## 2026-12-24 | update | macOS text styles, titles, and the icon shape
+
+- Source: Apple's typography, toolbars, app icons and layout pages, read 2026-12-24 at their `.md` addresses; Betty's sidebar title and project tiles.
+- Summary: The whole macOS text style table (only four sizes were given). New § Titles in navigation: length, what to name, large titles, and how to space one, which Apple does not say. App icons: how to draw the shape outside the system's mask. What is not Apple's is marked as judgement.
+- Touched: `foundations/typography.md`, `patterns/navigation.md`, `foundations/app-icons.md`

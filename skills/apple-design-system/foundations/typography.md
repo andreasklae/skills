@@ -59,7 +59,21 @@ match exactly.
 | Caption 1 | Regular | 12 pt | 16 pt | Semibold |
 | Caption 2 | Regular | 11 pt | 13 pt | Semibold |
 
-macOS defaults are smaller: Body 13 pt, Headline 13 pt bold, Title 1 22 pt, Large Title 26 pt.
+## macOS text styles
+
+| Style | Weight | Size | Line height | Emphasized |
+| --- | --- | --- | --- | --- |
+| Large Title | Regular | 26 pt | 32 pt | Bold |
+| Title 1 | Regular | 22 pt | 26 pt | Bold |
+| Title 2 | Regular | 17 pt | 22 pt | Bold |
+| Title 3 | Regular | 15 pt | 20 pt | Semibold |
+| Headline | Bold | 13 pt | 16 pt | Heavy |
+| Body | Regular | 13 pt | 16 pt | Semibold |
+| Callout | Regular | 12 pt | 15 pt | Semibold |
+| Subheadline | Regular | 11 pt | 14 pt | Semibold |
+| Footnote, Caption 1 | Regular | 10 pt | 13 pt | Semibold, Medium |
+| Caption 2 | Medium | 10 pt | 13 pt | Semibold |
+
 The full tables for every Dynamic Type size are in `https://developer.apple.com/design/human-interface-guidelines/typography` › Specifications.
 
 **macOS does not support Dynamic Type.** On the Mac, use system text styles and dynamic system
