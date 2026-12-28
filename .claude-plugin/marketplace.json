@@ -30,6 +30,13 @@
       "skills": ["./skills/cleanup"]
     },
     {
+      "name": "huh",
+      "description": "Explain the last message again, with some context, in simple words and the project's own terms",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/huh"]
+    },
+    {
       "name": "postmortem",
       "description": "Write down what went wrong, why this fix, and what would have caught it sooner",
       "source": "./",
